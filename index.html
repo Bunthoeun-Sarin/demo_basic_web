@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>John Doe - Personal Portfolio (Modern)</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      crossorigin="anonymous"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <!-- Custom CSS (Modern Dark/Light Theme) -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-bs-spy="scroll" data-bs-target="#mainNavbar" data-bs-offset="100">
+    <!-- Navigation Bar -->
+    <nav
+      id="mainNavbar"
+      class="navbar navbar-expand-lg navbar-dark fixed-top shadow"
+    >
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#home">J. DOE DEV</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item">
+              <a class="nav-link" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About Me</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#resume">Resume</a>
+              <!-- Updated Link -->
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+            <!-- Theme Toggle -->
+            <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+              <button
+                id="themeToggle"
+                title="Toggle Dark/Light Mode"
+                aria-label="Toggle Dark/Light Mode"
+              >
+                <!-- Icon is set by JavaScript on load -->
+                <i id="themeIcon" class="bi bi-moon-fill"></i>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section (Updated to Central Layout) -->
+    <section id="home">
+      <div class="container">
+        <div class="row justify-content-center g-5">
+          <div class="col-12 col-lg-8 text-center">
+            <!-- Profile Picture (Top Center) -->
+            <div
+              class="profile-picture mb-5"
+              data-aos="fade-down"
+              data-aos-duration="1200"
+            >
+              <img
+                src="https://placehold.co/400x400/00b894/0a0a0a?text=JD"
+                class="img-fluid"
+                alt="Profile Picture"
+              />
+            </div>
+
+            <!-- Name and Title (Middle Center) -->
+            <div
+              data-aos="fade-up"
+              data-aos-duration="1200"
+              data-aos-delay="300"
+            >
+              <h1 class="display-3 fw-bolder mb-3">
+                Hi, I'm
+                <span style="color: var(--primary-color)">John Doe</span>
+              </h1>
+              <p class="lead text-muted mb-4">
+                A passionate
+                <span class="fw-bold" style="color: var(--primary-color)"
+                  >Full-Stack Web Developer</span
+                >
+                creating fast, scalable, and responsive digital solutions.
+              </p>
+              <a href="#projects" class="btn btn-primary btn-lg me-2 shadow"
+                >View Portfolio</a
+              >
+              <a href="#contact" class="btn btn-outline-secondary btn-lg"
+                >Hire Me</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section (Updated with Contact Info) -->
+    <section id="about" data-aos="fade-up" data-aos-delay="200">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-10 text-center">
+            <h2 class="display-5 fw-bold mb-4">About Me</h2>
+            <p class="lead text-muted mb-4">
+              I am a dedicated developer with **4+ years of experience**
+              specializing in the MERN stack and leveraging modern front-end
+              frameworks to deliver high-performance user interfaces. I thrive
+              on clean code architecture, automated testing, and continuous
+              deployment practices.
+            </p>
+            <p class="lead text-muted mb-5">
+              My philosophy is simple: **build systems that last and user
+              experiences that delight.** I am constantly learning, currently
+              focusing on serverless architectures and advanced GraphQL
+              implementations.
+            </p>
+
+            <!-- Contact Details Added -->
+            <div class="row justify-content-center g-3">
+              <div class="col-md-6">
+                <div class="card p-3 h-100">
+                  <i
+                    class="bi bi-envelope text-center fs-3 mb-2"
+                    style="color: var(--primary-color)"
+                  ></i>
+                  <h6 class="fw-bold">Email</h6>
+                  <a
+                    href="mailto:john.doe@example.com"
+                    class="text-decoration-none"
+                    style="color: var(--text-color)"
+                    >john.doe@example.com</a
+                  >
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card p-3 h-100">
+                  <i
+                    class="bi bi-telephone text-center fs-3 mb-2"
+                    style="color: var(--primary-color)"
+                  ></i>
+                  <h6 class="fw-bold">Phone</h6>
+                  <p class="mb-0 text-muted">+1 (555) 123-4567</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resume Section (Experience & Education Side-by-Side) -->
+    <section id="resume" data-aos="fade-up" data-aos-delay="100">
+      <div class="container">
+        <h2 class="display-5 fw-bold text-center mb-5">My Resume</h2>
+
+        <div class="row g-5">
+          <!-- Left Side: Professional Experience (col-lg-6) -->
+          <div class="col-lg-6">
+            <h3
+              class="fw-bold text-center mb-4"
+              style="color: var(--primary-color)"
+              data-aos="fade-up"
+              data-aos-delay="200"
+            >
+              Professional Experience
+            </h3>
+            <div class="row justify-content-center g-4">
+              <!-- Experience Item 1 -->
+              <div class="col-12" data-aos="zoom-in-up" data-aos-delay="300">
+                <div class="card shadow border-0">
+                  <div class="card-body p-4">
+                    <h5 class="card-title">Senior Web Developer</h5>
+                    <h6 class="card-subtitle mb-2 text-muted">
+                      Tech Solutions Inc. | Jan 2022 - Present
+                    </h6>
+                    <ul class="card-text mt-3 text-muted">
+                      <li>
+                        Architected and deployed a multi-tenant SaaS
+                        application, improving deployment time by 40% using
+                        Docker and CI/CD pipelines.
+                      </li>
+                      <li>
+                        Developed highly performant custom hooks in React,
+                        reducing load times for core features by 25%.
+                      </li>
+                      <li>
+                        Collaborated directly with product owners to translate
+                        complex business requirements into technical
+                        specifications.
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <!-- Experience Item 2 -->
+              <div class="col-12" data-aos="zoom-in-up" data-aos-delay="400">
+                <div class="card shadow border-0">
+                  <div class="card-body p-4">
+                    <h5 class="card-title">Junior Web Developer</h5>
+                    <h6 class="card-subtitle mb-2 text-muted">
+                      Web Innovators | June 2020 - Dec 2021
+                    </h6>
+                    <ul class="card-text mt-3 text-muted">
+                      <li>
+                        Built responsive landing pages for various clients using
+                        Bootstrap 5 and vanilla JavaScript.
+                      </li>
+                      <li>
+                        Integrated RESTful APIs for dynamic content loading and
+                        state management across applications.
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Side: Education (col-lg-6) -->
+          <div class="col-lg-6">
+            <h3
+              class="fw-bold text-center mb-4"
+              style="color: var(--primary-color)"
+              data-aos="fade-up"
+              data-aos-delay="500"
+            >
+              Education
+            </h3>
+            <div class="row justify-content-center g-4">
+              <!-- Education Item 1 -->
+              <div class="col-12" data-aos="fade-right" data-aos-delay="600">
+                <div class="card shadow border-0">
+                  <div class="card-body p-4">
+                    <h5 class="card-title">M.S. in Computer Science</h5>
+                    <h6 class="card-subtitle mb-2 text-muted">
+                      Tech University, New York | <small>2020 - 2022</small>
+                    </h6>
+                    <p class="card-text">
+                      Specialized in scalable cloud computing and advanced data
+                      structures. Thesis: *Optimizing Real-time Data Streams*.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <!-- Education Item 2 -->
+              <div class="col-12" data-aos="fade-left" data-aos-delay="700">
+                <div class="card shadow border-0">
+                  <div class="card-body p-4">
+                    <h5 class="card-title">B.S. in Information Technology</h5>
+                    <h6 class="card-subtitle mb-2 text-muted">
+                      State College, California | <small>2016 - 2020</small>
+                    </h6>
+                    <p class="card-text">
+                      Graduated Summa Cum Laude. Focused coursework on software
+                      engineering principles and database management.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Extra space to balance the column heights visually -->
+              <div class="col-12 d-none d-lg-block">
+                <!-- Placeholder for visual balance on desktop -->
+                <div style="height: 10px"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Stack Section -->
+    <section id="skills" data-aos="fade-up" data-aos-delay="100">
+      <div class="container text-center">
+        <h2 class="display-5 fw-bold mb-5">Core Tech Stack & Skills</h2>
+        <div
+          class="d-flex flex-wrap justify-content-center"
+          data-aos="zoom-in"
+          data-aos-delay="200"
+        >
+          <span class="badge rounded-pill skill-badge">React & Redux</span>
+          <span class="badge rounded-pill skill-badge">Node.js / Express</span>
+          <span class="badge rounded-pill skill-badge">TypeScript</span>
+          <span class="badge rounded-pill skill-badge">MongoDB / Mongoose</span>
+          <span class="badge rounded-pill skill-badge">PostgreSQL</span>
+          <span class="badge rounded-pill skill-badge"
+            >HTML5 & CSS3 (Flexbox/Grid)</span
+          >
+          <span class="badge rounded-pill skill-badge">Bootstrap 5</span>
+          <span class="badge rounded-pill skill-badge"
+            >Git / GitHub / GitLab</span
+          >
+          <span class="badge rounded-pill skill-badge">Docker & CI/CD</span>
+          <span class="badge rounded-pill skill-badge"
+            >Cloud Services (AWS/Azure)</span
+          >
+          <span class="badge rounded-pill skill-badge"
+            >RESTful APIs & GraphQL</span
+          >
+          <span class="badge rounded-pill skill-badge"
+            >Testing (Jest/Enzyme)</span
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" data-aos="fade-up" data-aos-delay="100">
+      <div class="container">
+        <h2 class="display-5 fw-bold text-center mb-5">Featured Projects</h2>
+        <div class="row g-4">
+          <!-- Project 1 -->
+          <div
+            class="col-md-6 col-lg-4"
+            data-aos="zoom-in"
+            data-aos-delay="200"
+          >
+            <div class="card shadow border-0 project-card">
+              <img
+                src="https://placehold.co/600x400/0f1c3a/00b894?text=SAAS+PLATFORM"
+                class="card-img-top rounded-top"
+                alt="Project 1 Screenshot"
+              />
+              <div class="card-body p-4">
+                <h5 class="card-title">Multi-Tenant SaaS Platform</h5>
+                <p class="card-text text-muted">
+                  A fully containerized, microservices-based SaaS platform
+                  handling millions of daily requests. Tech: React, Node.js,
+                  Docker.
+                </p>
+                <a href="#" class="btn btn-primary me-2 btn-sm"
+                  ><i class="bi bi-github"></i> Code</a
+                >
+                <a href="#" class="btn btn-outline-secondary btn-sm"
+                  ><i class="bi bi-box-arrow-up-right"></i> Demo</a
+                >
+              </div>
+            </div>
+          </div>
+          <!-- Project 2 -->
+          <div
+            class="col-md-6 col-lg-4"
+            data-aos="zoom-in"
+            data-aos-delay="300"
+          >
+            <div class="card shadow border-0 project-card">
+              <img
+                src="https://placehold.co/600x400/0f1c3a/00b894?text=ANALYTICS+DASHBOARD"
+                class="card-img-top rounded-top"
+                alt="Project 2 Screenshot"
+              />
+              <div class="card-body p-4">
+                <h5 class="card-title">Real-time Analytics Dashboard</h5>
+                <p class="card-text text-muted">
+                  An interactive dashboard for visualizing large financial
+                  datasets, featuring high-speed data fetching and charting.
+                </p>
+                <a href="#" class="btn btn-primary me-2 btn-sm"
+                  ><i class="bi bi-github"></i> Code</a
+                >
+                <a href="#" class="btn btn-outline-secondary btn-sm"
+                  ><i class="bi bi-box-arrow-up-right"></i> Demo</a
+                >
+              </div>
+            </div>
+          </div>
+          <!-- Project 3 -->
+          <div
+            class="col-md-6 col-lg-4"
+            data-aos="zoom-in"
+            data-aos-delay="400"
+          >
+            <div class="card shadow border-0 project-card">
+              <img
+                src="https://placehold.co/600x400/0f1c3a/00b894?text=E-COMMERCE+API"
+                class="card-img-top rounded-top"
+                alt="Project 3 Screenshot"
+              />
+              <div class="card-body p-4">
+                <h5 class="card-title">Headless E-commerce API</h5>
+                <p class="card-text text-muted">
+                  A robust, secure backend built with Node.js and PostgreSQL to
+                  handle complex inventory and order management.
+                </p>
+                <a href="#" class="btn btn-primary me-2 btn-sm"
+                  ><i class="bi bi-github"></i> Code</a
+                >
+                <a href="#" class="btn btn-outline-secondary btn-sm"
+                  ><i class="bi bi-box-arrow-up-right"></i> Demo</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Get in Touch (Contact) Section -->
+    <section id="contact" data-aos="fade-up" data-aos-delay="100">
+      <div class="container">
+        <h2 class="display-5 fw-bold text-center mb-5">Let's Connect</h2>
+        <div class="row justify-content-center">
+          <div class="col-lg-8" data-aos="fade-in" data-aos-delay="200">
+            <form
+              action="#"
+              method="POST"
+              class="p-4 rounded-3"
+              style="background-color: var(--card-bg)"
+            >
+              <p class="text-center text-muted mb-4">
+                I'm currently available for freelance opportunities or full-time
+                roles. Drop me a line!
+              </p>
+              <div class="mb-3">
+                <label for="name" class="form-label">Name</label>
+                <input type="text" class="form-control" id="name" required />
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email address</label>
+                <input type="email" class="form-control" id="email" required />
+              </div>
+              <div class="mb-3">
+                <label for="message" class="form-label">Message</label>
+                <textarea
+                  class="form-control"
+                  id="message"
+                  rows="5"
+                  required
+                ></textarea>
+              </div>
+              <div class="text-center mt-4">
+                <button type="submit" class="btn btn-primary btn-lg shadow">
+                  Send Message
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-4">
+      <div class="container text-center">
+        <div class="mb-3">
+          <a href="#" class="social-icon mx-3"><i class="bi bi-github"></i></a>
+          <a href="#" class="social-icon mx-3"
+            ><i class="bi bi-linkedin"></i
+          ></a>
+          <a href="#" class="social-icon mx-3"
+            ><i class="bi bi-twitter-x"></i
+          ></a>
+          <a href="mailto:john.doe@example.com" class="social-icon mx-3"
+            ><i class="bi bi-envelope"></i
+          ></a>
+        </div>
+        <p class="mb-0 text-muted">
+          &copy; 2025 John Doe | Crafted with
+          <span style="color: var(--primary-color)">Teal</span> & Code.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle (includes Popper) -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- AOS Animation JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script>
+      // 1. Initialize AOS (Animate On Scroll)
+      AOS.init({
+        duration: 1200,
+        once: true,
+        delay: 100,
+      });
+
+      // 2. Close responsive navbar when a nav link is clicked
+      document
+        .querySelectorAll(".navbar-nav .nav-link")
+        .forEach(function (link) {
+          link.addEventListener("click", function () {
+            // Check if the navbar-toggler is visible (mobile view)
+            var navbarToggler = document.querySelector(".navbar-toggler");
+            if (window.getComputedStyle(navbarToggler).display !== "none") {
+              // Get the collapsible element
+              var collapseElement = document.querySelector(".navbar-collapse");
+              var bsCollapse = new bootstrap.Collapse(collapseElement, {
+                toggle: false,
+              });
+              bsCollapse.hide();
+            }
+          });
+        });
+
+      // --- 3. Dark/Light Mode Logic ---
+      const themeToggle = document.getElementById("themeToggle");
+      const themeIcon = document.getElementById("themeIcon");
+      const body = document.body;
+      const THEME_KEY = "portfolio-theme";
+
+      function applyTheme(theme) {
+        body.setAttribute("data-theme", theme);
+        // Update the icon based on the *current* theme being applied
+        if (theme === "light") {
+          themeIcon.classList.replace("bi-moon-fill", "bi-sun-fill");
+        } else {
+          themeIcon.classList.replace("bi-sun-fill", "bi-moon-fill");
+        }
+        localStorage.setItem(THEME_KEY, theme);
+      }
+
+      function toggleTheme() {
+        const currentTheme = body.getAttribute("data-theme");
+        const newTheme = currentTheme === "dark" ? "light" : "dark";
+        applyTheme(newTheme);
+      }
+
+      // Apply theme from localStorage or default to 'dark'
+      function loadTheme() {
+        const savedTheme = localStorage.getItem(THEME_KEY) || "dark";
+        applyTheme(savedTheme);
+      }
+
+      // Event Listeners
+      window.addEventListener("load", loadTheme);
+      themeToggle.addEventListener("click", toggleTheme);
+    </script>
+  </body>
+</html>

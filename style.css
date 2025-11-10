@@ -1,0 +1,236 @@
+/* --- 1. Define Color Variables (Default is Deep Dark/Black Mode) --- */
+:root {
+  /* Primary Accent */
+  --primary-color: #00b894;
+
+  /* Deep Dark/Black Theme Colors */
+  --body-bg: #0a0a0a; /* Changed to near-black */
+  --text-color: #e0e0e0;
+  --card-bg: #1b1b1b; /* Darker card background */
+  --text-muted-color: #aaaaaa;
+  --pattern-dot-color: #222222; /* Dots for the black background */
+  --footer-bg: #000000; /* Pure black footer */
+  --input-bg: #222222;
+  --input-border: #444;
+  --navbar-bg: rgba(10, 10, 10, 0.95); /* Semi-transparent black navbar */
+}
+
+/* --- 2. Light Theme Overrides (No change needed here) --- */
+[data-theme="light"] {
+  --primary-color: #008f71; /* Slightly darker accent for light contrast */
+
+  /* Light Theme Colors */
+  --body-bg: #f5f5f5;
+  --text-color: #333333;
+  --card-bg: #ffffff;
+  --text-muted-color: #6c757d;
+  --pattern-dot-color: #cccccc; /* Light grey dots */
+  --footer-bg: #e0e0e0;
+  --input-bg: #ffffff;
+  --input-border: #ced4da;
+  --navbar-bg: rgba(245, 245, 245, 0.95);
+}
+
+/* --- 3. Apply Variables and Global Styles --- */
+body {
+  font-family: "Inter", sans-serif;
+  color: var(--text-color);
+  position: relative;
+  transition: background-color 0.4s, color 0.4s;
+
+  /* Apply Subtle Pattern Background using variables */
+  background-color: var(--body-bg);
+  background-image: radial-gradient(var(--pattern-dot-color) 1px, transparent 0),
+    radial-gradient(var(--pattern-dot-color) 1px, var(--body-bg) 0);
+  background-size: 30px 30px;
+  background-position: 0 0, 15px 15px;
+}
+
+/* General text color overrides for dark/light theme */
+.text-muted {
+  color: var(--text-muted-color) !important;
+}
+.display-4,
+.display-5,
+.h2 {
+  color: var(--text-color) !important;
+}
+
+/* --- Layout & Sections --- */
+section {
+  padding-top: 100px;
+  padding-bottom: 80px;
+  background-color: transparent; /* Show body pattern */
+}
+
+/* --- Navigation Bar --- */
+.navbar {
+  background-color: var(--navbar-bg) !important;
+  backdrop-filter: blur(5px);
+}
+.navbar-brand {
+  color: var(--primary-color) !important;
+  font-size: 1.5rem;
+}
+.nav-link {
+  color: var(--text-color) !important;
+}
+.nav-link:hover,
+.nav-link.active {
+  color: var(--primary-color) !important;
+  border-bottom: 2px solid var(--primary-color);
+}
+.navbar-nav .nav-item {
+  margin: 0 5px;
+}
+
+/* Theme Toggle Button */
+#themeToggle {
+  cursor: pointer;
+  color: var(--primary-color);
+  border: none;
+  background: none;
+  font-size: 1.5rem;
+  padding: 0 10px;
+  transition: transform 0.2s;
+}
+#themeToggle:hover {
+  transform: scale(1.1);
+}
+
+/* --- Hero Section --- */
+#home {
+  min-height: 100vh;
+  /* Note: We use a solid color here instead of a gradient to simplify light mode transition */
+  background: var(--body-bg);
+  padding-bottom: 0;
+  /* Use flexbox to vertically center content within the min-height container */
+  display: flex;
+  align-items: center;
+}
+
+/* Profile Picture Bounce Animation Keyframes (Enhanced for visual impact) */
+@keyframes bounce-animation {
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-20px);
+  }
+  60% {
+    transform: translateY(-10px);
+  }
+}
+
+#home .profile-picture img {
+  max-width: 380px;
+  width: 100%;
+  height: auto;
+  border-radius: 50%;
+  border: 6px solid var(--primary-color);
+  box-shadow: 0 0 40px rgba(0, 184, 148, 0.6);
+  animation: bounce-animation 4s ease-in-out infinite;
+}
+
+/* --- Buttons --- */
+.btn-primary {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+  transition: all 0.3s;
+  font-weight: 600;
+}
+.btn-primary:hover {
+  background-color: color-mix(
+    in srgb,
+    var(--primary-color) 80%,
+    black
+  ); /* Darker hover effect */
+  border-color: color-mix(in srgb, var(--primary-color) 80%, black);
+  transform: scale(1.02);
+}
+.btn-outline-secondary {
+  color: var(--primary-color);
+  border-color: var(--primary-color);
+  transition: all 0.3s;
+  font-weight: 600;
+}
+.btn-outline-secondary:hover {
+  background-color: var(--primary-color);
+  color: var(
+    --card-bg
+  ); /* Use card-bg which is white in light mode, dark in dark mode */
+  border-color: var(--primary-color);
+  transform: scale(1.02);
+}
+
+/* --- Card Styles (Education, Experience, Projects) --- */
+.card {
+  background-color: var(--card-bg);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+.card-title {
+  color: var(--primary-color) !important;
+  font-weight: 700 !important;
+}
+
+/* Project Card Hover Effect */
+.project-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 100%;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  /* Use primary color for hover shadow accent */
+  box-shadow: 0 10px 30px
+    color-mix(in srgb, var(--primary-color) 50%, transparent);
+}
+
+/* --- Skills/Stack Badges --- */
+#skills .skill-badge {
+  background-color: var(--card-bg) !important;
+  color: var(--primary-color) !important;
+  border: 1px solid var(--primary-color);
+  padding: 0.8em 1.5em;
+  font-weight: 600;
+  margin: 5px;
+  transition: all 0.3s;
+}
+#skills .skill-badge:hover {
+  background-color: var(--primary-color) !important;
+  color: var(
+    --body-bg
+  ) !important; /* Text color flips to body background color */
+  transform: translateY(-3px);
+}
+
+/* --- Contact Form Input Styling --- */
+.form-control {
+  background-color: var(--input-bg) !important;
+  border-color: var(--input-border) !important;
+  color: var(--text-color) !important;
+}
+.form-control:focus {
+  box-shadow: 0 0 0 0.25rem
+    color-mix(in srgb, var(--primary-color) 30%, transparent) !important;
+  border-color: var(--primary-color) !important;
+}
+
+/* --- Footer --- */
+footer {
+  background-color: var(--footer-bg);
+}
+footer .social-icon {
+  color: var(--text-color);
+  transition: color 0.3s;
+}
+footer .social-icon:hover {
+  color: var(--primary-color);
+  transform: scale(1.1);
+}
